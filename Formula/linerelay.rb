@@ -4,25 +4,25 @@
 class Linerelay < Formula
   desc "Read a personal LINE account and approve drafts before they are sent"
   homepage "https://github.com/pathorsAI/linerelay"
-  version "0.9.0"
+  version "0.10.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://assets.pathors.com/linerelay/0.9.0/linerelay-darwin-arm64.gz"
-      sha256 "af5bc64a9d9aaf852534a8b332e453cc917ddad2d7aab82ba01793d8d120399b"
+      url "https://assets.pathors.com/linerelay/0.10.0/linerelay-darwin-arm64.gz"
+      sha256 "2ad04c5dd90d4fdbd4d94ebed0be55090887744d7e39cf0a6dacc5ea44fd89c6"
     else
-      url "https://assets.pathors.com/linerelay/0.9.0/linerelay-darwin-x64.gz"
-      sha256 "97783cb2320e37b85047bd46dabde4306a9a9286c2bbfaf71a69ea3f41829483"
+      url "https://assets.pathors.com/linerelay/0.10.0/linerelay-darwin-x64.gz"
+      sha256 "3fb657e61da3db1013ad86b21003d0f0eeb165209c7d808a60d321cf97e45133"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://assets.pathors.com/linerelay/0.9.0/linerelay-linux-arm64.gz"
-      sha256 "b3186cd51bcbe6a95081b20e34c89c4743edd3b3cdeae42ebc98287d07325ca3"
+      url "https://assets.pathors.com/linerelay/0.10.0/linerelay-linux-arm64.gz"
+      sha256 "a5643e2b3f6422f6634f530e953530570b6f83b8e6b73498a4e40ac9f640c2b6"
     else
-      url "https://assets.pathors.com/linerelay/0.9.0/linerelay-linux-x64.gz"
-      sha256 "148561084ab02916de441f095c7407d014852d5a3637744d0b015a5068c21ab9"
+      url "https://assets.pathors.com/linerelay/0.10.0/linerelay-linux-x64.gz"
+      sha256 "84082085d9ca115b83a07694129b62ed6d9e9029eec0ee30f92ac9a82e9e4a4b"
     end
   end
 
